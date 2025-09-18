@@ -18,7 +18,7 @@ I'm always looking for opportunities in the tech area, where I can apply my soli
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![Jest](https://img.shields.io/badge/-Jest-C21325?style=flat&logo=jest&logoColor=white)
 
+
 <p align="left">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=hugofpiani&show_icons=true&theme=dark&count_private=true"/>
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hugofpiani&layout=compact&langs_count=8&theme=dark"/>
 </p>
